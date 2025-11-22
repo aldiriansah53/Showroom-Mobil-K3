@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Showroom Mobil K3</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      /* Animasi Fade Hero */
+      .fade-in {
+        opacity: 0;
+        animation: fadeInHero 2s forwards;
+      }
+      @keyframes fadeInHero {
+        to {
+          opacity: 1;
+        }
+      }
+      /* Card animasi hover */
+      .car-card {
+        transition: transform 0.4s, box-shadow 0.4s;
+      }
+      .car-card:hover {
+        transform: translateY(-10px) scale(1.04);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+        border-color: #007bff;
+      }
+      /* Animasi bagian ketika scroll untuk mobil */
+      .animated-section {
+        opacity: 0;
+        transform: translateY(40px);
+        transition: all 0.8s;
+      }
+      .animated-section.visible {
+        opacity: 1;
+        transform: none;
+      }
+      #hero {
+        position: center;
+        background: linear-gradient(120deg, rgba(0, 0, 0, 0.5), rgba(255, 255, 255, 0.4)), url('man-woman-closing-deal.jpg') center center/cover no-repeat;
+        min-height: 500px;
+        color: #ffffff;
+      }
+      #hero .container {
+        position: relative;
+        z-index: 2;
+      }
+      .warna-text {
+        color:#ffffff ;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      }
+      .navbar-brand {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body style="background: linear-gradient(135deg, #ffffff 40%, #000000)">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#">SHOWROOM MOBIL K3</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto"> 
+            <li class="nav-item"><a href="#hero" class="nav-link">Beranda</a></li>
+            <li class="nav-item"><a href="#cars" class="nav-link">Mobil</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="py-5 mb-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 fade-in">
+            <h1 class="display-4 fw-bold mb-2 text-primary text-white">Showroom Mobil Impian Anda</h1>
+            <p class="warna-text">Temukan, pilih, dan rasakan mobil terbaik dengan penawaran menarik dan pelayanan ramah.</p>
+            <a href="#cars" class="btn btn-dark btn-lg shadow-lg">Lihat Katalog</a>
+          </div>
+    </section>
+
+    <!-- Mobil Section -->
+    <!-- Mobil Section -->
+    <section id="cars" class="py-5">
+      <div class="container">
+        <h2 class="mb-4 text-center fw-bold">Mobil Pilihan Kami</h2>
+        <div class="row">
+          <!-- Card Mobil 1 -->
+          <div class="col-md-4 mb-4 animated-section">
+            <div class="card car-card h-100 shadow-sm">
+              <img src="suvsporty.jpeg" class="card-img-top" alt="SUV" />
+              <div class="card-body">
+                <h5 class="card-title">SUV Sporty</h5>
+                <p class="card-text">SUV modern, nyaman dikendarai, cocok untuk keluarga. Diskon spesial bulan ini!</p>
+                <span class="badge bg-primary">Promo</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card Mobil 2 -->
+          <div class="col-md-4 mb-4 animated-section">
+            <div class="card car-card h-100 shadow-sm">
+              <img src="sedan.jpeg" class="card-img-top" alt="Sedan" />
+              <div class="card-body">
+                <h5 class="card-title">Sedan Elegan</h5>
+                <p class="card-text">Tampil mewah dan prestisius, cocok untuk eksekutif muda dengan teknologi terbaru.</p>
+                <span class="badge bg-info">Baru</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card Mobil 3 -->
+          <div class="col-md-4 mb-4 animated-section">
+            <div class="card car-card h-100 shadow-sm">
+              <img src="hatchbackcity.jpeg" class="card-img-top" alt="Hatchback" />
+              <div class="card-body">
+                <h5 class="card-title">Hatchback City</h5>
+                <p class="card-text">Mobil kompak, irit, cocok untuk anak muda & gaya kota metropolitan.</p>
+                <span class="badge bg-warning text-dark">Favorit</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card Mobil 4 -->
+          <div class="col-md-4 mb-4 animated-section">
+            <div class="card car-card h-100 shadow-sm">
+              <img src="mpvkeluarga.jpeg" class="card-img-top" alt="MPV" />
+              <div class="card-body">
+                <h5 class="card-title">MPV Keluarga</h5>
+                <p class="card-text">Mobil keluarga berkapasitas besar, aman dan nyaman untuk perjalanan jauh.</p>
+                <span class="badge bg-success">Keluarga</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card Mobil 5 -->
+          <div class="col-md-4 mb-4 animated-section">
+            <div class="card car-card h-100 shadow-sm">
+              <img src="pickup.jpeg" class="card-img-top" alt="Pickup" />
+              <div class="card-body">
+                <h5 class="card-title">Pick Up Serbaguna</h5>
+                <p class="card-text">Kuat dan tangguh untuk berbagai kebutuhan bisnis & harian.</p>
+                <span class="badge bg-secondary">Bisnis</span>
+              </div>
+            </div>
+          </div>
+          <!-- Card Mobil 6 -->
+          <div class="col-md-4 mb-4 animated-section">
+            <div class="card car-card h-100 shadow-sm">
+              <img src="convertible.jpeg" class="card-img-top" alt="Convertible" />
+              <div class="card-body">
+                <h5 class="card-title">Convertible Sport</h5>
+                <p class="card-text">Mobil sporty dengan atap terbuka, cocok untuk tampil beda dan bergaya.</p>
+                <span class="badge bg-danger">Sport</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="mb-4 text-center fw-bold">Hubungi Kami</h2>
+        <div class="row justify-content-center">
+          <div class="col-md-6">
+            <form>
+              <div class="mb-3">
+                <label for="nama" class="form-label">Nama</label>
+                <input type="text" class="form-control" id="nama" required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required />
+              </div>
+              <div class="mb-3">
+                <label for="pesan" class="form-label">Pesan</label>
+                <textarea class="form-control" id="pesan" rows="3" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-dark">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 bg-dark text-white text-center">
+      <div class="container">© 2025 Showroom Mobil K3. Semua hak cipta dilindungi.</div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Animasi saat scroll untuk card mobil
+      function revealSections() {
+        const sections = document.querySelectorAll('.animated-section');
+        const triggerBottom = window.innerHeight * 0.87;
+        sections.forEach((sec) => {
+          const secTop = sec.getBoundingClientRect().top;
+          if (secTop < triggerBottom) sec.classList.add('visible');
+          else sec.classList.remove('visible');
+        });
+      }
+      window.addEventListener('scroll', revealSections);
+      revealSections(); // Inisialisasi saat awal
+    </script>
+  </body>
+</html>
